@@ -12,71 +12,71 @@
   </tr>
 </table>
 
-<div dir="rtl">
+---
 
-## مين أنا
+**Digital Transformation Consultant | Full-Stack Developer | Cybersecurity Expert**
 
-مطوّر Fullstack واستشاري تحول رقمي، بخبرة 25 سنة متدرجة بين تطوير البرمجيات وإدارة المنصات والأمن السيبراني.
+Welcome to my GitHub profile!
 
-أعمل مع أصحاب الأعمال والفرق على تحويل الاحتياج إلى نظام شغّال: تحليل الفكرة، تصميم الحل، التطوير، ثم التشغيل والمتابعة، مع وضع الأمان في الاعتبار من البداية.
+I'm Waleed Abdel Maqsoud, a Digital Transformation & Information Security Consultant, Full-Stack Developer, AI Solutions Researcher, and Business Development Strategist with 25 years of progressive experience in Information Technology.
 
-أهتم ببناء منتجات SaaS وERP، وبمراجعة أمان التطبيقات واكتشاف الثغرات قبل استغلالها.
-
-## التخصصات
-
-- **إدارة المواقع الإلكترونية والتطبيقات الذكية** — تشغيل المواقع والتطبيقات، ومتابعة الأداء، والتطوير المستمر.
-- **الاستثمار الرقمي** — تقييم الفرص الرقمية وربط القرار التقني بالعائد المتوقع.
-- **الأمن السيبراني: اختبار الاختراق واكتشاف الثغرات** — فحص التطبيقات والشبكات لاكتشاف نقاط الضعف ومعالجتها.
-- **تطوير الأعمال والأفكار الإبداعية** — تحويل الفكرة إلى منتج أو خدمة قابلة للتنفيذ.
-- **تطوير Fullstack** — واجهات أمامية وخلفية وقواعد بيانات، من التصميم حتى النشر.
-- **استشارات التحول الرقمي** — نقل العمل من الإجراءات اليدوية إلى أنظمة وأتمتة.
-- **مكافحة الجرائم الإلكترونية** — تحليل الحوادث والإجراءات الوقائية.
-
-## المشاريع
-
-| المشروع | الوصف | الرابط |
-|---|---|---|
-| **OpenX ERP** | منصة CRM وERP عربية أولاً، مع فريق موظفين بالذكاء الاصطناعي (إدارة، مبيعات، تسويق، حسابات، عقارات، دعم عملاء). | [openxerp.com](https://www.openxerp.com) |
-| **منصة المحاماة** | منصة رقمية لقطاع المحاماة. | [يُستكمل: الاسم والرابط] |
-| **MediaBoom** | استوديو منصات ذكية: SaaS وERP وذكاء اصطناعي. | [mediaboom.com.eg](https://mediaboom.com.eg) |
-
-[يُستكمل: دوري في كل مشروع، وحالة كل مشروع، وأي مشاريع تانية تحب تضيفها]
-
-## التقنيات
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-بيستخدم كمان الذكاء الاصطناعي والأتمتة وبناء سير العمل (Workflow) في المنصات اللي بيشتغل عليها.
-
-## أشتغل على
-
-- بناء وتشغيل منصات SaaS وERP عربية أولاً، زي OpenX ERP.
-- مشاريع تحول رقمي وأتمتة لسير العمل داخل الشركات.
-- مراجعات أمان واختبار اختراق للتطبيقات.
-- [يُستكمل: نوع المشاريع اللي بتحب تشتغل عليها والقيمة اللي بتقدّمها]
-
-## للتواصل
-
-- البريد: info@mediaboom.com.eg
-- الموقع: [mediaboom.com.eg](https://mediaboom.com.eg)
-- المنصة: [openxerp.com](https://www.openxerp.com)
-- لينكدإن: [يُستكمل]
-
-</div>
+I specialize in designing, developing, securing, and managing digital ecosystems that transform business ideas into scalable, intelligent, and sustainable technology solutions.
 
 ---
 
-## English (short)
+## 🚀 Core Expertise
 
-**Waleed Abd El Maqsoud** — Fullstack developer and digital transformation consultant based in Giza, Egypt, with 25 years of progressive experience.
+- Full-Stack Web & Application Development
+- Digital Transformation & Technology Consulting
+- AI Applications, AI Agents & Intelligent Automation
+- Cybersecurity & Information Security
+- Ethical Hacking & Penetration Testing
+- Vulnerability Assessment & Security Auditing
+- Web Applications & Cloud Infrastructure Management
+- ERP, CRM & SaaS Solutions
+- Digital Investment & Technology Business Development
+- Creative Product Strategy & Innovation
 
-I build and run websites and smart applications, advise on digital transformation and business development, and work in cybersecurity: penetration testing, vulnerability discovery and cybercrime prevention.
+---
 
-Projects: **OpenX ERP** (Arabic-first CRM/ERP with AI agent teams), a **legal-sector platform**, and **MediaBoom** (smart-platform studio for SaaS, ERP and AI).
+## 💻 Technology & Development
 
-Stack: Python, PHP, JavaScript, plus AI, automation and workflow design.
+Full-Stack Engineering | Backend & Frontend Development | API Integration | Database Architecture | Cloud Solutions | DevOps | Application Security | AI Integration.
 
-Contact: info@mediaboom.com.eg · [mediaboom.com.eg](https://mediaboom.com.eg)
+---
 
+## 🛡️ Cybersecurity & Research
+
+- Cybercrime Awareness & Digital Threat Analysis
+- Security Assessment & Penetration Testing
+- Vulnerability Discovery & Responsible Disclosure
+- Web and Application Security
+- Information Security Governance
+- Digital Risk Management
+
+All security research and testing activities are conducted within authorized environments and responsible disclosure frameworks.
+
+---
+
+## 🤖 AI & Digital Innovation
+
+Exploring and developing:
+
+- AI-powered business platforms
+- Multi-Agent AI Systems
+- Intelligent Business Automation
+- AI-Driven ERP & CRM
+- Smart Digital Services
+- Innovative FinTech and Investment Solutions
+
+---
+
+## 🎯 My Mission
+
+To build secure, intelligent, and innovative digital solutions that empower businesses, accelerate digital transformation, and turn ambitious ideas into real-world technology products.
+
+---
+
+**Technology | Security | Innovation | Business Growth**
+
+📍 Egypt | Middle East | Global Projects
