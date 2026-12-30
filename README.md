@@ -24,6 +24,56 @@ I specialize in designing, developing, securing, and managing digital ecosystems
 
 ---
 
+## 📦 Repositories
+
+24 public repositories, organised by what they do. Everything runs offline, Python projects use the standard library only, and each one ships with a licence and a tested quick start. [Browse all repositories →](https://github.com/waleedivr?tab=repositories)
+
+### 🤖 AI Agents & Automation
+
+- [**ai-agents-toolkit**](https://github.com/waleedivr/ai-agents-toolkit) — Four agent patterns that actually run: ReAct, JSON tool use, planner-executor and multi-agent orchestration.
+- [**mcp-servers-collection**](https://github.com/waleedivr/mcp-servers-collection) — Four Model Context Protocol servers (files, SQLite, HTTP, time) on a small JSON-RPC framework.
+- [**agent-orchestrator**](https://github.com/waleedivr/agent-orchestrator) — Run many agent tasks in parallel with a concurrency limit, retries, per-task timeouts and a separate log per agent.
+- [**agent-memory-system**](https://github.com/waleedivr/agent-memory-system) — Short and long term memory for agents, JSON or SQLite, with TF-IDF recall in Arabic and English.
+- [**agent-skills-pack**](https://github.com/waleedivr/agent-skills-pack) — Eight Markdown skills for coding agents: specs, TDD, refactoring, debugging, security review, docs, task management, release review.
+- [**ai-app-templates**](https://github.com/waleedivr/ai-app-templates) — Four working app templates — chatbot, RAG, classification, extraction — that run with no API key.
+- [**ai-eval-harness**](https://github.com/waleedivr/ai-eval-harness) — Score agent and model output: pass rates, similarity, keyword recall, latency and cost.
+
+### 🌍 Arabic AI & Language
+
+- [**arabic-ai-toolkit**](https://github.com/waleedivr/arabic-ai-toolkit) — Arabic text normalisation, segmentation, keywords, extractive summaries and TF-IDF semantic search.
+- [**document-ai-arabic**](https://github.com/waleedivr/document-ai-arabic) — Arabic PDF text extraction with entity and invoice/contract parsing into structured JSON.
+- [**prompt-library-ar**](https://github.com/waleedivr/prompt-library-ar) — 63 Arabic prompts with declared variables and expected outputs, loadable from code.
+
+### 🛡️ Cybersecurity
+
+- [**llm-security-toolkit**](https://github.com/waleedivr/llm-security-toolkit) — Defensive checks for LLM apps: prompt injection detection, leak scanning of model output, agent tool audit.
+- [**ai-pentest-agent**](https://github.com/waleedivr/ai-pentest-agent) — Authorised-only pentest agent: recon, port scan, web checks, evidence and a report. Refuses any target outside the scope file.
+- [**security-headers-auditor**](https://github.com/waleedivr/security-headers-auditor) — Audit a live website's security headers, TLS certificate, redirects and information leaks.
+- [**cyber-skills-roadmap**](https://github.com/waleedivr/cyber-skills-roadmap) — Arabic roadmap from zero to professional: 10 stages, free official sources, certificates and 30 exercises.
+
+### 💻 Arabic Web & Full-Stack
+
+- [**ecommerce-starter-ar**](https://github.com/waleedivr/ecommerce-starter-ar) — Complete RTL storefront: catalogue, cart, discounts, checkout and an admin panel, no libraries.
+- [**rtl-web-starter**](https://github.com/waleedivr/rtl-web-starter) — RTL-first web app starter: landing page, dashboard, dark mode and core components.
+
+### 📈 Business & Digital Transformation
+
+- [**digital-transformation-toolkit**](https://github.com/waleedivr/digital-transformation-toolkit) — Assessment templates: current state, maturity scoring, roadmap, prioritisation, KPIs and adoption.
+- [**business-development-toolkit**](https://github.com/waleedivr/business-development-toolkit) — Business model canvas, pricing calculator, TAM/SAM/SOM sizing, pitch deck and feasibility templates.
+- [**digital-marketing-tools**](https://github.com/waleedivr/digital-marketing-tools) — 30-day content calendar, ad copy with platform character limits, campaign tracker (CTR/CPC/ROAS) and a technical SEO audit.
+- [**business-automation-scripts**](https://github.com/waleedivr/business-automation-scripts) — Turn business spreadsheets into reports: sales performance, lead scoring, receivables ageing.
+- [**invoice-generator-ar**](https://github.com/waleedivr/invoice-generator-ar) — Arabic/English PDF invoices from JSON with correct RTL typography, VAT and optional Arabic-Indic digits.
+- [**data-insights-toolkit**](https://github.com/waleedivr/data-insights-toolkit) — One command turns a CSV into a business report with PNG charts.
+- [**digital-investment-toolkit**](https://github.com/waleedivr/digital-investment-toolkit) — Digital asset valuation, portfolio tracking, ROI/CAGR and risk scoring. Educational, not investment advice.
+
+### 🎓 Education & Community
+
+- [**kids-skills-and-online-safety**](https://github.com/waleedivr/kids-skills-and-online-safety) — Free Arabic guide to children's skills (0–18) and digital safety for parents and teachers.
+
+Code is MIT licensed; the written guides (Arabic prompts, the cybersecurity roadmap, the children's guide) are CC BY 4.0.
+
+---
+
 ## 🚀 Core Expertise
 
 - Full-Stack Web & Application Development
