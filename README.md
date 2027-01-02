@@ -1,26 +1,49 @@
 <table>
   <tr>
     <td width="180" valign="middle" align="center">
-      <img src="assets/profile.jpg" width="160" alt="Waleed Abd El Maqsoud — Fullstack developer, digital transformation consultant, cybersecurity">
+      <img src="assets/profile.jpg" width="160" alt="Waleed Abd El Maqsoud, Digital transformation and cybersecurity consultant, AI applications researcher, technology investor">
     </td>
     <td valign="middle">
-      <h1>Waleed Abd El Maqsoud</h1>
-      <p><strong>مطوّر Fullstack · استشاري تحول رقمي · أمن سيبراني واختبار اختراق</strong></p>
-      <p>إدارة مواقع وتطبيقات ذكية · استثمار رقمي · تطوير أعمال وأفكار إبداعية · مكافحة جرائم إلكترونية</p>
-      <p>📧 info@mediaboom.com.eg &nbsp;·&nbsp; 🌐 <a href="https://mediaboom.com.eg">mediaboom.com.eg</a> &nbsp;·&nbsp; 💼 لينكدإن: [يُستكمل]</p>
+      <h1>Waleed Abdel Maqsoud · وليد عبد المقصود</h1>
+      <p><strong>استشاري التحول الرقمي والأمن السيبراني · باحث في تطبيقات الذكاء الاصطناعي · مستثمر تقني</strong></p>
+      <p>Digital Transformation &amp; Cybersecurity Consultant · AI Applications Researcher · Technology Investor</p>
+      <p>📧 info@mediaboom.com.eg &nbsp;·&nbsp; 🌐 <a href="https://mediaboom.com.eg">mediaboom.com.eg</a> &nbsp;·&nbsp; 💼 LinkedIn: [يُستكمل]</p>
     </td>
   </tr>
 </table>
 
 ---
 
-**Digital Transformation Consultant | Full-Stack Developer | Cybersecurity Expert**
+## 👤 نبذة · About
 
-Welcome to my GitHub profile!
+٢٥ عامًا في تقنية المعلومات: من العتاد والبرمجيات، إلى تطبيقات الويب والموبايل، وتحليل النظم، وأمن المعلومات، وتحليل الشفرات، واختبار الاختراق، وصولًا إلى التحول الرقمي وتطوير الأعمال والحلول التقنية المتكاملة. وخلال السنوات العشر الأخيرة، استشاريًا تقنيًا واستراتيجيًا لعدد من الشركات.
 
-I'm Waleed Abdel Maqsoud, a Digital Transformation & Information Security Consultant, Full-Stack Developer, AI Solutions Researcher, and Business Development Strategist with 25 years of progressive experience in Information Technology.
+أعمل اليوم على ثلاثة محاور متصلة: بناء الأنظمة والبرمجيات ووكلاء الذكاء الاصطناعي، وتأمينها، وربط التكنولوجيا بالقانون، خصوصًا قانون مكافحة جرائم تقنية المعلومات المصري رقم ١٧٥ لسنة ٢٠١٨ ولائحته التنفيذية. وأستثمر في مشروعات التكنولوجيا والتحول الرقمي في مصر والسعودية والإمارات وإندونيسيا.
 
-I specialize in designing, developing, securing, and managing digital ecosystems that transform business ideas into scalable, intelligent, and sustainable technology solutions.
+**English.** Twenty-five years in information technology: hardware and software, web and mobile applications, systems analysis, information security, cryptanalysis and penetration testing, through to digital transformation, business development and integrated technology solutions. Ten of those years as a technical and strategic consultant to companies.
+
+Today I work on three connected fronts: building systems, software and AI agents; securing them; and connecting technology to law, in particular Egypt's Anti-Cybercrime Law No. 175 of 2018 and its executive regulations. I invest in technology and digital transformation ventures across Egypt, Saudi Arabia, the UAE and Indonesia.
+
+---
+
+## 🧭 أربعة محاور · Four tracks
+
+| المحور · Track | المدة · Span | التركيز · Focus |
+| --- | --- | --- |
+| **استشاري التحول الرقمي والأمن السيبراني**<br>Digital Transformation & Cybersecurity Consultant | ١٠ سنوات · 10 years | دراسات الاحتياجات التقنية، نماذج الأعمال، البنية الرقمية، أمن المعلومات وإدارة المخاطر<br>Needs assessment, business models, digital foundation, information security and risk |
+| **تطوير تقني وبرمجيات**<br>Technology & Software Development | ٢٥ عامًا · 25 years | عتاد وبرمجيات، ويب وموبايل، تحليل نظم، أمن معلومات، تحليل شفرات، اختبار اختراق<br>Hardware and software, web and mobile, systems analysis, security, cryptanalysis, pentesting |
+| **مستثمر رقمي ومطوّر أعمال**<br>Digital Investor & Business Developer | السنوات الأخيرة · recent years | منصات رقمية، حلول AI، أنظمة ERP وCRM، أتمتة، أسواق مصر والسعودية والإمارات وإندونيسيا<br>Digital platforms, AI solutions, ERP and CRM, automation, four markets |
+| **محلل تقني إعلامي وتوعية بالجرائم الإلكترونية**<br>Media Technology Analyst & Cybercrime Awareness | حضور ممتد · ongoing | تحليل تقني، توعية بمخاطر الإنترنت والجرائم الإلكترونية، الخصوصية الرقمية<br>Technical analysis, cybercrime and privacy awareness |
+
+---
+
+## 🛠️ المهارات · Skills
+
+**المقدمة · Top three:** Digital Transformation · Cybersecurity · Artificial Intelligence
+
+**الأساسية · Core:** Information Security · Information Systems · AI Agents & Automation · Software Development · Full-Stack Development · ERP & CRM Systems · Penetration Testing · Risk Management · Technology Strategy · Strategic Consulting · Solution Architecture · AI Governance · Data Protection · Incident Response · Cloud Security
+
+**المساندة · Supporting:** Cryptanalysis · Cybercrime Awareness · Web Development · Mobile Application Development · IT Infrastructure · Enterprise Architecture · Business Development · Technology Investment · Digital Entrepreneurship
 
 ---
 
@@ -31,9 +54,22 @@ I specialize in designing, developing, securing, and managing digital ecosystems
 | **منصة المحاماة (Almohamah)** | منصة قانونية عربية: قاعدة معرفة قانونية ببحث هجين (BM25 + متجهات + إعادة ترتيب)، ووكلاء AI للبحث والاستشهادات ومراجعة العقود. |
 | **QERP** | نظام ERP: شاشات تشغيل، صلاحيات وأدوار، مفاتيح تكامل، وتقارير إدارية. |
 | **SHORTS** | منصة فيديو قصير. |
-| **MediaBoom** | شركة التحول الرقمي — [mediaboom.com.eg](https://mediaboom.com.eg) |
+| **MediaBoom** | شركة التحول الرقمي، [mediaboom.com.eg](https://mediaboom.com.eg) |
 
 In English: an Arabic legal platform (legal knowledge base with hybrid BM25 + vector search, and AI agents for research, citations and contract review), QERP (an ERP covering operations screens, roles and permissions, integrations and reporting), SHORTS (a short-video platform), and MediaBoom, a digital transformation company.
+
+---
+
+## 🎯 مشروعات مختارة · Selected projects
+
+- **أدوات عربية للذكاء الاصطناعي**، تطبيع النص العربي، التقطيع، الكلمات المفتاحية، التلخيص، والبحث الدلالي. · **Arabic AI toolkit**، normalisation, segmentation, keywords, summarisation and semantic search.
+- **أدوات أمنية دفاعية لتطبيقات النماذج اللغوية**، كشف التلاعب بالتوجيهات، فحص تسريب المخرجات، تدقيق أدوات الوكلاء. · **Defensive tooling for LLM apps**، prompt-injection detection, output leak scanning, agent tool auditing.
+- **وكيل اختبار اختراق بترخيص صريح فقط**، يرفض أي هدف خارج نطاق مكتوب. · **Authorised-only pentest agent**، refuses any target outside a written scope.
+- **خريطة مهارات عربية للأمن السيبراني**، من الصفر إلى الاحتراف بمصادر رسمية مجانية. · **Arabic cybersecurity skills roadmap**، zero to professional, free official sources.
+- **أدوات تحول رقمي وتطوير أعمال**، تقييم الوضع الحالي، النضج، خارطة الطريق، الأولويات، مؤشرات القياس. · **Digital transformation and business toolkits**، current state, maturity, roadmap, prioritisation, KPIs.
+- **دليل عربي لمهارات الأطفال (٠–١٨) والسلامة الرقمية**، مجاني للأهل والمدرسين. · **Arabic guide to children's skills (0–18) and digital safety**، free for parents and teachers.
+
+كل ما سبق بدون أسماء عملاء أو أرقام داخلية. · No client names and no internal numbers anywhere above.
 
 ---
 
@@ -84,6 +120,20 @@ In English: an Arabic legal platform (legal knowledge base with hybrid BM25 + ve
 - [**kids-skills-and-online-safety**](https://github.com/waleedivr/kids-skills-and-online-safety) — Free Arabic guide to children's skills (0–18) and digital safety for parents and teachers.
 
 Code is MIT licensed; the written guides (Arabic prompts, the cybersecurity roadmap, the children's guide) are CC BY 4.0.
+
+---
+
+---
+
+## ⚖️ القانون والتكنولوجيا · Cyber Law & Digital Awareness
+
+سلسلة توعوية مستمرة عن قانون مكافحة جرائم تقنية المعلومات المصري رقم ١٧٥ لسنة ٢٠١٨ ولائحته التنفيذية: الجريمة المعلوماتية، الدخول غير المشروع، الاعتداء على البيانات، الابتزاز الإلكتروني، الأدلة الرقمية وحجية المحادثات، الاحتيال والتصيد، حماية البيانات والخصوصية، ومسؤولية الشركات عن أمن المعلومات.
+
+في كل موضوع فصل واضح بين ثلاثة أشياء: **النص القانوني**، و**التفسير الفني**، و**الرأي المهني**. والمحتوى توعوي عام، وليس استشارة قانونية.
+
+An ongoing public-awareness series on Egypt's Anti-Cybercrime Law No. 175 of 2018 and its executive regulations: what a cybercrime is, unlawful access, attacks on data, electronic extortion, digital evidence and the weight of electronic messages, fraud and phishing, data protection and privacy, and corporate responsibility for information security. Every piece separates the legal text, the technical reading and the professional opinion. General awareness content, not legal advice.
+
+---
 
 ---
 
@@ -143,3 +193,9 @@ To build secure, intelligent, and innovative digital solutions that empower busi
 **Technology | Security | Innovation | Business Growth**
 
 📍 Egypt | Middle East | Global Projects
+
+---
+
+**أرحب بالتواصل المهني، وبناء الشراكات الاستراتيجية، وفرص الاستثمار، والتعاون في مجالات التكنولوجيا والذكاء الاصطناعي والتحول الرقمي والأمن السيبراني.**
+
+**I welcome meaningful connections, strategic partnerships, technology investment opportunities, and collaborations that create real value through innovation, cybersecurity, and digital transformation.**
