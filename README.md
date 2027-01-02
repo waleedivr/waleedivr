@@ -24,9 +24,22 @@ I specialize in designing, developing, securing, and managing digital ecosystems
 
 ---
 
+## 🚀 أعمل حاليًا على · Currently building
+
+| المشروع | الوصف |
+| --- | --- |
+| **منصة المحاماة (Almohamah)** | منصة قانونية عربية: قاعدة معرفة قانونية ببحث هجين (BM25 + متجهات + إعادة ترتيب)، ووكلاء AI للبحث والاستشهادات ومراجعة العقود. |
+| **QERP** | نظام ERP: شاشات تشغيل، صلاحيات وأدوار، مفاتيح تكامل، وتقارير إدارية. |
+| **SHORTS** | منصة فيديو قصير. |
+| **MediaBoom** | شركة التحول الرقمي — [mediaboom.com.eg](https://mediaboom.com.eg) |
+
+In English: an Arabic legal platform (legal knowledge base with hybrid BM25 + vector search, and AI agents for research, citations and contract review), QERP (an ERP covering operations screens, roles and permissions, integrations and reporting), SHORTS (a short-video platform), and MediaBoom, a digital transformation company.
+
+---
+
 ## 📦 Repositories
 
-24 public repositories, organised by what they do. Everything runs offline, Python projects use the standard library only, and each one ships with a licence and a tested quick start. [Browse all repositories →](https://github.com/waleedivr?tab=repositories)
+25 public repositories, organised by what they do. Everything runs offline, Python projects use the standard library only, and each one ships with a licence and a tested quick start. [Browse all repositories →](https://github.com/waleedivr?tab=repositories)
 
 ### 🤖 AI Agents & Automation
 
